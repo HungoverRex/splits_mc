@@ -1,0 +1,407 @@
+[
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Boundary Rd.",
+    "AddressRange": "3600-3700"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Gilmore Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Willingdon Ave.",
+    "AddressRange": "4400-4500"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Delta Ave.",
+    "AddressRange": "4800-4900"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Springer Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Holdom Ave.",
+    "AddressRange": "5600-5700"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Sperling Ave.",
+    "AddressRange": "6600-6700"
+  },
+  {
+    "OnStreet": "HASTINGS ST.",
+    "AtStreet": "Duthie Ave.",
+    "AddressRange": "7100-7200"
+  },
+  {
+    "OnStreet": "PARKER ST.",
+    "AtStreet": "Boundary Rd.",
+    "AddressRange": "3600-3700"
+  },
+  {
+    "OnStreet": "PARKER ST.",
+    "AtStreet": "Gilmore Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "PARKER ST.",
+    "AtStreet": "Willingdon Ave.",
+    "AddressRange": "4400-4500"
+  },
+  {
+    "OnStreet": "PARKER ST.",
+    "AtStreet": "Delta Ave.",
+    "AddressRange": "4800-4900"
+  },
+  {
+    "OnStreet": "PARKER ST.",
+    "AtStreet": "Springer Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "PARKER ST.",
+    "AtStreet": "Holdom Ave.",
+    "AddressRange": "5600-5700"
+  },
+  {
+    "OnStreet": "CURTIS ST.",
+    "AtStreet": "Sperling Ave.",
+    "AddressRange": "6600-6700"
+  },
+  {
+    "OnStreet": "CURTIS ST.",
+    "AtStreet": "Duthie Ave.",
+    "AddressRange": "7100-7200"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Boundary Rd.",
+    "AddressRange": "3600-3700"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Gilmore Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Willingdon Ave.",
+    "AddressRange": "4400-4500"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Delta Ave.",
+    "AddressRange": "4800-4900"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Springer Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Holdom Ave.",
+    "AddressRange": "5600-5700"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Bainbridge Ave.",
+    "AddressRange": "7000-7100"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Gaglardi Way",
+    "AddressRange": "8500-8600"
+  },
+  {
+    "OnStreet": "LOUGHEED HWY.",
+    "AtStreet": "Production",
+    "AddressRange": "8400-8500"
+  },
+  {
+    "OnStreet": "CANADA WAY",
+    "AtStreet": "Smith Ave.",
+    "AddressRange": "3700-3800"
+  },
+  {
+    "OnStreet": "CANADA WAY",
+    "AtStreet": "Willingdon Ave.",
+    "AddressRange": "4400-4500"
+  },
+  {
+    "OnStreet": "CANADA WAY",
+    "AtStreet": "Sperling Ave.",
+    "AddressRange": "4900-5000"
+  },
+  {
+    "OnStreet": "CANADA WAY",
+    "AtStreet": "Burris St.",
+    "AddressRange": "5800-5900"
+  },
+  {
+    "OnStreet": "CANADA WAY",
+    "AtStreet": "Edmonds St.",
+    "AddressRange": "7200-7300"
+  },
+  {
+    "OnStreet": "CANADA WAY",
+    "AtStreet": "10th Ave.",
+    "AddressRange": "7800-900 (New West.)"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Patterson Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Willingdon Ave.",
+    "AddressRange": "4400-4500"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Nelson Ave.",
+    "AddressRange": "4800-4900"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Royal Oak Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Gilley Ave.",
+    "AddressRange": "6200-6300"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Griffiths Ave.",
+    "AddressRange": "6800-6900"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Sperling Ave.",
+    "AddressRange": "7000-7100"
+  },
+  {
+    "OnStreet": "KINGSWAY",
+    "AtStreet": "Edmonds St.",
+    "AddressRange": "7200-7300"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Patterson Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Sussex Ave.",
+    "AddressRange": "4300-4400"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Nelson Ave.",
+    "AddressRange": "4800-4900"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Royal Oak Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Kingsway",
+    "AddressRange": "5700-5800"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Gilley Ave.",
+    "AddressRange": "6200-6300"
+  },
+  {
+    "OnStreet": "IMPERIAL ST.",
+    "AtStreet": "Sperling Ave.",
+    "AddressRange": "6600-6700"
+  },
+  {
+    "OnStreet": "RUMBLE ST.",
+    "AtStreet": "Joffre Ave.",
+    "AddressRange": "3700-3800"
+  },
+  {
+    "OnStreet": "RUMBLE ST.",
+    "AtStreet": "Patterson Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "RUMBLE ST.",
+    "AtStreet": "Nelson Ave.",
+    "AddressRange": "4800-4900"
+  },
+  {
+    "OnStreet": "RUMBLE ST.",
+    "AtStreet": "Royal Oak Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "RUMBLE ST.",
+    "AtStreet": "Gilley Ave.",
+    "AddressRange": "6200-6300"
+  },
+  {
+    "OnStreet": "MARINE DRIVE",
+    "AtStreet": "Patterson Ave.",
+    "AddressRange": "4000-4100"
+  },
+  {
+    "OnStreet": "MARINE DRIVE",
+    "AtStreet": "Sussex St.",
+    "AddressRange": "4300-4400"
+  },
+  {
+    "OnStreet": "MARINE DRIVE",
+    "AtStreet": "Nelson Ave.",
+    "AddressRange": "4600-4700"
+  },
+  {
+    "OnStreet": "MARINE DRIVE",
+    "AtStreet": "Royal Oak Ave.",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "WILLINGDON AVE.",
+    "AtStreet": "Hastings St.",
+    "AddressRange": "300-400"
+  },
+  {
+    "OnStreet": "WILLINGDON AVE.",
+    "AtStreet": "Parker St.",
+    "AddressRange": "900-1000"
+  },
+  {
+    "OnStreet": "WILLINGDON AVE.",
+    "AtStreet": "Lougheed Hwy",
+    "AddressRange": "1900-2000"
+  },
+  {
+    "OnStreet": "WILLINGDON AVE.",
+    "AtStreet": "Canada Way",
+    "AddressRange": "3200-3300"
+  },
+  {
+    "OnStreet": "WILLINGDON AVE.",
+    "AtStreet": "Moscrop St.",
+    "AddressRange": "4600-4700"
+  },
+  {
+    "OnStreet": "WILLINGDON AVE.",
+    "AtStreet": "Kingsway",
+    "AddressRange": "5900-6000"
+  },
+  {
+    "OnStreet": "ROYAL OAK",
+    "AtStreet": "Oakland St.",
+    "AddressRange": "5900-6000"
+  },
+  {
+    "OnStreet": "ROYAL OAK",
+    "AtStreet": "Kingsway",
+    "AddressRange": "6400-6500"
+  },
+  {
+    "OnStreet": "ROYAL OAK",
+    "AtStreet": "Imperial St.",
+    "AddressRange": "6700-6800"
+  },
+  {
+    "OnStreet": "ROYAL OAK",
+    "AtStreet": "Rumble St.",
+    "AddressRange": "7500-7600"
+  },
+  {
+    "OnStreet": "GILLEY AVE.",
+    "AtStreet": "Imperial St.",
+    "AddressRange": "6700-6800"
+  },
+  {
+    "OnStreet": "GILLEY AVE.",
+    "AtStreet": "Kingsway",
+    "AddressRange": "6900-7000"
+  },
+  {
+    "OnStreet": "GILLEY AVE.",
+    "AtStreet": "Rumble St.",
+    "AddressRange": "7500-7600"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Hastings St.",
+    "AddressRange": "300-400"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Lougheed Hwy.",
+    "AddressRange": "2000-2100"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Moscrop St.",
+    "AddressRange": "4600-4700"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Burke",
+    "AddressRange": "5100-5200"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Kingsway",
+    "AddressRange": "5600-5700"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Imperial St.",
+    "AddressRange": "6700-6800"
+  },
+  {
+    "OnStreet": "BOUNDARY RD.",
+    "AtStreet": "Marine Way",
+    "AddressRange": "8600-8700"
+  },
+  {
+    "OnStreet": "SPERLING AVE.",
+    "AtStreet": "Hastings St.",
+    "AddressRange": "300-400"
+  },
+  {
+    "OnStreet": "SPERLING AVE.",
+    "AtStreet": "Curtis St.",
+    "AddressRange": "900-1000"
+  },
+  {
+    "OnStreet": "SPERLING AVE.",
+    "AtStreet": "Halifax St.",
+    "AddressRange": "1700-1800"
+  },
+  {
+    "OnStreet": "DUTHIE AVE.",
+    "AtStreet": "Hastings St.",
+    "AddressRange": "300-400"
+  },
+  {
+    "OnStreet": "DUTHIE AVE.",
+    "AtStreet": "Curtis St.",
+    "AddressRange": "900-1000"
+  },
+  {
+    "OnStreet": "DUTHIE AVE.",
+    "AtStreet": "Halifax St.",
+    "AddressRange": "1700-1800"
+  }
+]
